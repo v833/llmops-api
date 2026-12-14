@@ -9,7 +9,7 @@ from typing import List  # For type hinting
 from langchain.chains.query_constructor.schema import AttributeInfo
 from langchain.retrievers import SelfQueryRetriever
 
-key = "pcsk_vTvx6_CQRdW74RPuuRnLfNZeeAFo9Q77SgDLekaUVspFVF1oZFGecPqKm3FoBmzbuZaX2"
+key = os.getenv("PINECONE_API_KEY")
 
 dotenv.load_dotenv()
 
