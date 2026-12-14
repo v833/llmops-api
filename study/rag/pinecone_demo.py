@@ -1,11 +1,12 @@
+import os
 from langchain_pinecone import PineconeVectorStore
 from langchain_community.embeddings import QianfanEmbeddingsEndpoint
 from langchain_core.embeddings import Embeddings # Import base class
 from typing import List # For type hinting
 
-ak = 'uexDJXSAF3qDg7tR3vkQZLOS'
-sk = 'ovpeF9z5CcZleDczaFuc49AVhOjxGezS'
-key = 'pcsk_vTvx6_CQRdW74RPuuRnLfNZeeAFo9Q77SgDLekaUVspFVF1oZFGecPqKm3FoBmzbuZaX2'
+ak = os.getenv("QIANFAN_AK")
+sk = os.getenv("QIANFAN_SK")
+key = os.getenv("PINECONE_API_KEY")
 
 # --- Custom Embedding Wrapper ---
 class QianfanFloatEmbedding(Embeddings):
